@@ -1,0 +1,22 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.7.5",
+  "resource_changes": [
+    {
+      "address": "google_storage_bucket_iam_binding.private",
+      "type": "google_storage_bucket_iam_binding",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "bucket": "bucket-good-private",
+          "role": "roles/storage.objectViewer",
+          "members": [
+            "group:storage-readers@example.com"
+          ]
+        }
+      }
+    }
+  ]
+}

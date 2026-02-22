@@ -1,0 +1,17 @@
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+**/.terraform.lock.hcl
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Conftest/OPA downloads
+bin/

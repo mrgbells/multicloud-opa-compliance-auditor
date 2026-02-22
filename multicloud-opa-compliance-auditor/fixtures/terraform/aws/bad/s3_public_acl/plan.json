@@ -1,0 +1,21 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.7.5",
+  "resource_changes": [
+    {
+      "address": "aws_s3_bucket.bad_acl",
+      "mode": "managed",
+      "type": "aws_s3_bucket",
+      "name": "bad_acl",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "bucket": "example-bad-acl",
+          "acl": "public-read"
+        }
+      }
+    }
+  ]
+}

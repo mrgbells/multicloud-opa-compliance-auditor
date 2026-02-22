@@ -1,0 +1,32 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.7.5",
+  "resource_changes": [
+    {
+      "address": "google_compute_firewall.db_world",
+      "type": "google_compute_firewall",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "name": "fw-db-world",
+          "direction": "INGRESS",
+          "source_ranges": [
+            "::/0"
+          ],
+          "allow": [
+            {
+              "protocol": "tcp",
+              "ports": [
+                "5432",
+                "3306",
+                "27017"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

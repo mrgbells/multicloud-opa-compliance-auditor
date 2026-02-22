@@ -1,0 +1,26 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.7.5",
+  "resource_changes": [
+    {
+      "address": "aws_security_group_rule.rdp_ipv6",
+      "type": "aws_security_group_rule",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "type": "ingress",
+          "from_port": 3389,
+          "to_port": 3389,
+          "protocol": "tcp",
+          "cidr_blocks": [],
+          "ipv6_cidr_blocks": [
+            "::/0"
+          ],
+          "security_group_id": "sg-123456"
+        }
+      }
+    }
+  ]
+}

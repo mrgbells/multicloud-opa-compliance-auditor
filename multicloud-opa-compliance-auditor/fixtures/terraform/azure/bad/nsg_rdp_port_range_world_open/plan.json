@@ -1,0 +1,23 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.7.5",
+  "resource_changes": [
+    {
+      "address": "azurerm_network_security_rule.rdp_range",
+      "type": "azurerm_network_security_rule",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "direction": "Inbound",
+          "access": "Allow",
+          "source_address_prefixes": [
+            "0.0.0.0/0"
+          ],
+          "destination_port_range": "3389-3390"
+        }
+      }
+    }
+  ]
+}

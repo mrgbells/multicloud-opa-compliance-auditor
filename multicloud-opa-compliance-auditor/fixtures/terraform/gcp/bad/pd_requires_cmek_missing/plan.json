@@ -1,0 +1,21 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.7.5",
+  "resource_changes": [
+    {
+      "address": "google_compute_disk.bad_cmek",
+      "type": "google_compute_disk",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "name": "pd-bad-cmek",
+          "labels": {
+            "require_cmek": "true"
+          }
+        }
+      }
+    }
+  ]
+}

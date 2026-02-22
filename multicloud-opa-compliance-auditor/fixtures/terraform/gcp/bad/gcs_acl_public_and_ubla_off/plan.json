@@ -1,0 +1,36 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.7.5",
+  "resource_changes": [
+    {
+      "address": "google_storage_bucket.b",
+      "type": "google_storage_bucket",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "name": "bucket-bad-acl",
+          "uniform_bucket_level_access": {
+            "enabled": false
+          }
+        }
+      }
+    },
+    {
+      "address": "google_storage_bucket_acl.acl",
+      "type": "google_storage_bucket_acl",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "bucket": "bucket-bad-acl",
+          "predefined_acl_entities": [
+            "allUsers"
+          ]
+        }
+      }
+    }
+  ]
+}

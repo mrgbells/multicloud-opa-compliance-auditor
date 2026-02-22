@@ -1,0 +1,21 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.7.5",
+  "resource_changes": [
+    {
+      "address": "azurerm_managed_disk.bad_cmek",
+      "type": "azurerm_managed_disk",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "name": "disk-bad-cmek",
+          "tags": {
+            "require_cmek": "true"
+          }
+        }
+      }
+    }
+  ]
+}
